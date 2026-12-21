@@ -676,6 +676,58 @@
       "review_queue": 105,
       "quality_gates": "Python regression, synthetic triage evaluation and frontend tests passed before this scan",
       "validation_scope": "Software regression only; not independent epidemiological validation"
+    },
+    {
+      "week": "2026-W52",
+      "recorded_at": "2026-12-21T00:23:14.161919+00:00",
+      "schema_version": "3.0",
+      "last_scan": "2026-12-21T00:23:02.570995+00:00",
+      "coverage": "degraded",
+      "sources": [
+        {
+          "id": "who",
+          "status": "ok",
+          "items": 50,
+          "signals": 41,
+          "errors": []
+        },
+        {
+          "id": "paho",
+          "status": "ok",
+          "items": 10,
+          "signals": 3,
+          "errors": []
+        },
+        {
+          "id": "news",
+          "status": "error",
+          "items": 0,
+          "signals": 0,
+          "errors": [
+            "HTTP 429"
+          ]
+        },
+        {
+          "id": "mastodon",
+          "status": "ok",
+          "items": 240,
+          "signals": 165,
+          "errors": []
+        },
+        {
+          "id": "reddit",
+          "status": "disabled",
+          "items": 0,
+          "signals": 0,
+          "errors": [
+            "Credentials not configured"
+          ]
+        }
+      ],
+      "documents": 647,
+      "review_queue": 98,
+      "quality_gates": "Python regression, synthetic triage evaluation and frontend tests passed before this scan",
+      "validation_scope": "Software regression only; not independent epidemiological validation"
     }
   ]
 }
